@@ -1,4 +1,4 @@
 Project: QuickSnap
 Feature Owner: Team Leader
-Control Rule: Space starts the game
+Control Rule: Spacebar starts automatic card flipping
 Score Rule: Correct snap increases score
