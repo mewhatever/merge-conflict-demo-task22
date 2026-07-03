@@ -1,4 +1,4 @@
 Project: QuickSnap
 Feature Owner: Team Leader
-Control Rule: Space starts the game
+Control Rule: Enter key starts the game manually
 Score Rule: Correct snap increases score
