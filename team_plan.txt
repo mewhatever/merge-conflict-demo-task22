@@ -1,4 +1,4 @@
 Project: QuickSnap
 Feature Owner: Team Leader
-Control Rule: Spacebar starts automatic card flipping
+Control Rule: Spacebar starts automatic card flipping; Enter key can be used for manual start if required
 Score Rule: Correct snap increases score
